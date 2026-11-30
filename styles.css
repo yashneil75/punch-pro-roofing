@@ -295,9 +295,7 @@ button { font: inherit; color: inherit; }
 
 /* ---------- contact ---------- */
 .contact { display: grid; grid-template-columns: 472px 1fr; min-height: 100vh; position: relative; overflow: hidden; }
-.contact__left { padding: 84px var(--g) 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 60px; position: relative; overflow: hidden; }
-.contact__lede, .contact__info { position: relative; z-index: 1; }
-.contact__info { background: rgb(var(--black)); }
+.contact__left { padding: 84px var(--g) 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; overflow: hidden; }
 .contact__lede { font-size: clamp(20px, 1.8vw, 24px); line-height: 1.2; letter-spacing: -.02em; max-width: 19em; }
 .contact__info { margin: 0; border-top: 1px solid rgb(var(--white) / .8); }
 .contact__info > div { display: grid; grid-template-columns: 90px 1fr; padding: 12px 0; border-bottom: 1px solid rgb(var(--white) / .8); }
@@ -305,7 +303,7 @@ button { font: inherit; color: inherit; }
 .contact__info dd { margin: 0; font-size: 18px; }
 .contact__info a:hover { color: rgb(var(--coral)); }
 .contact__right { position: relative; border-left: 1px solid rgb(var(--white) / .8); padding: 84px var(--g) 40px; display: flex; flex-direction: column; justify-content: flex-end; }
-.contact__art { position: absolute; left: 0; right: 0; top: 50%; width: 100%; transform: translateY(-50%); overflow: visible; pointer-events: none; }
+.contact__art { width: 100%; height: auto; max-height: 46vh; overflow: visible; pointer-events: none; }
 .contact__art path { fill: none; stroke: rgb(var(--coral)); stroke-width: 54; stroke-linejoin: miter; }
 .js .contact__art path { stroke-dasharray: 1000; stroke-dashoffset: 1000; transition: stroke-dashoffset 1.8s var(--ease); }
 .contact.is-in .contact__art path { stroke-dashoffset: 0; }
@@ -422,7 +420,7 @@ button { font: inherit; color: inherit; }
   .contact { min-height: 0; }
   .contact__left { padding: 64px var(--g) 40px; }
   .contact__right { border-left: 0; border-top: 1px solid rgb(var(--white) / .8); padding-top: 50px; padding-bottom: 60px; }
-  .contact__left { min-height: 640px; }
+  .contact__art { max-height: none; }
   .services__head-l, .storm__left, .process__head, .work__head { padding-top: 64px; }
   .storm__right, .about__right { padding-top: 22px; }
 

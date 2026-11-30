@@ -2,13 +2,13 @@
 
 Website for Punch Pro Roofing & Siding, Inc., 1783 N Buckley Dr, Fayetteville, AR 72701. (479) 225-8085.
 
-Plain HTML, CSS and JavaScript. No build step. Open `index.html` in a browser, or host the folder on any static host (GitHub Pages, Netlify, Cloudflare Pages).
+Plain HTML, CSS and JavaScript. No build step. The visual style (coral / near-black / warm gray, thin grid lines, technical-drawing details) is modeled on enerblock.net; all text, drawings and code here are original. Open `index.html` in a browser, or host the folder on any static host (GitHub Pages, Netlify, Cloudflare Pages).
 
 ## Adding job photos
 
 1. Copy the photos into `images/work/`. Resize them to about 2000px wide first so the page loads fast.
 2. List them in `photos.js`. There are examples in that file.
-3. The "Our Work" section and its menu link show up once at least one photo is listed.
+3. The "Our Work" carousel and its menu link show up once at least one photo is listed.
 
 Before/after pairs get a drag slider. Take both shots from the same spot so they line up.
 

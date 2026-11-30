@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Punch Pro Roofing &amp; Siding | Fayetteville, AR</title>
   <meta name="description" content="Roof replacement, roof repair, siding and home repairs in Fayetteville, Arkansas. Owens Corning Preferred Contractor. Call (479) 225-8085.">
-  <meta name="theme-color" content="#14181b">
+  <meta name="theme-color" content="#FF5949">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -32,247 +32,299 @@
   </script>
 </head>
 <body>
-
   <a class="skip" href="#main">Skip to content</a>
 
-  <div class="topbar">
-    <div class="wrap topbar__inner">
-      <span>1783 N Buckley Dr, Fayetteville</span>
-      <span class="topbar__hours">Mon–Fri, 9 to 5</span>
-      <a href="tel:+14792258085">(479) 225-8085</a>
-    </div>
-  </div>
-
-  <header class="nav" id="nav">
-    <div class="wrap nav__inner">
-      <a class="brand" href="#top" aria-label="Punch Pro Roofing and Siding, home">
-        <svg class="brand__mark" viewBox="0 0 40 32" aria-hidden="true"><path d="M2 18 20 3l18 15" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="miter"/><path d="M9 17v13h22V17" fill="none" stroke="currentColor" stroke-width="3"/><rect x="17" y="21" width="6" height="9" fill="var(--copper)"/></svg>
-        <span class="brand__text"><b>Punch Pro</b><small>Roofing &amp; Siding</small></span>
+  <!-- HEADER -->
+  <header class="header" id="header" data-theme="light">
+    <a class="logo" href="#top" aria-label="Punch Pro Roofing and Siding, back to top">
+      <svg class="logo__mark" viewBox="0 0 40 34" aria-hidden="true"><path d="M3 15 20 3l17 12M3 24 20 12l17 12M3 33 20 21l17 12" fill="none" stroke="currentColor" stroke-width="5"/></svg>
+      <span class="logo__word">Punch Pro<i class="sq"></i></span>
+    </a>
+    <div class="header__actions">
+      <button class="menu-btn" id="menu-open" aria-expanded="false" aria-controls="menu">
+        <span class="menu-btn__label">Menu</span>
+        <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <a class="button button--dark header__call" href="tel:+14792258085">
+        <span class="button__text"><span class="button__label" data-text="(479) 225-8085">(479) 225-8085</span></span>
+        <span class="button__icon"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
       </a>
-      <nav class="nav__links" aria-label="Main">
-        <a href="#services">Services</a>
-        <a href="#work" data-needs-photos>Our Work</a>
-        <a href="#storm">Storm Damage</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="btn btn--copper nav__call" href="tel:+14792258085">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" fill="currentColor"/></svg>
-        <span>Call now</span>
-      </a>
-      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
-    </div>
-    <div class="mobile-menu" id="mobile-menu" hidden>
-      <a href="#services">Services</a>
-      <a href="#work" data-needs-photos>Our Work</a>
-      <a href="#storm">Storm Damage</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a class="btn btn--copper" href="tel:+14792258085">Call (479) 225-8085</a>
     </div>
   </header>
+
+  <!-- MENU -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__scrim" data-close></div>
+    <nav class="menu__panel" aria-label="Main">
+      <div class="menu__top">
+        <span class="logo__word logo__word--coral">Punch Pro<i class="sq"></i></span>
+        <button class="menu__close" data-close aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M21 3 3 21"/></svg></button>
+      </div>
+      <ul class="menu__links">
+        <li><a href="#layers">How we build a roof</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#storm">Storm damage</a></li>
+        <li data-needs-photos><a href="#work">Our work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu__foot">
+        <div><span class="tag">Office</span>1783 N Buckley Dr<br>Fayetteville, AR 72701</div>
+        <div><span class="tag">Hours</span>Mon–Fri, 9 to 5<br><a href="tel:+14792258085">(479) 225-8085</a></div>
+      </div>
+    </nav>
+  </div>
 
   <main id="main">
 
     <!-- HERO -->
-    <section class="hero" id="top">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <p class="eyebrow reveal">Fayetteville, Arkansas &middot; Since 2012</p>
-          <h1 class="hero__title reveal">
-            <span>A roof you</span>
-            <span>don’t have to</span>
-            <span class="hl">think about.</span>
-          </h1>
-          <p class="hero__lede reveal">
-            We put on new roofs, fix the ones that leak, and hang siding on homes across Northwest Arkansas.
-            You talk to the people doing the work, and you get a straight answer about what your house needs.
-          </p>
-          <div class="hero__actions reveal">
-            <a class="btn btn--copper btn--lg" href="tel:+14792258085">Call (479) 225-8085</a>
-            <a class="btn btn--ghost btn--lg" href="#contact">Ask for an estimate</a>
-          </div>
-          <ul class="creds reveal" aria-label="Credentials">
-            <li><b>Owens Corning</b><span>Preferred Contractor</span></li>
-            <li><b>BBB Accredited</b><span>Since September 2013</span></li>
-            <li><b>Local</b><span>Office on Buckley Dr</span></li>
-          </ul>
-        </div>
-
-        <div class="hero__art" aria-hidden="true">
-          <svg id="house" viewBox="0 0 600 460" preserveAspectRatio="xMidYMid meet"></svg>
-          <p class="hero__art-caption"><span class="dot"></span> Shingles, siding, trim. Laid one course at a time.</p>
-        </div>
+    <section class="hero bg-coral" id="top" data-theme="light">
+      <div class="hero__left">
+        <h1 class="hero__title" data-split>Roofs built for Arkansas weather</h1>
+        <p class="hero__sub" data-split>New roofs, roof repair and siding for homes in Fayetteville and around Northwest Arkansas.</p>
       </div>
-      <div class="hero__ticker" aria-hidden="true">
-        <div class="ticker__track">
-          <span>Roof replacement</span><i></i><span>Leak repair</span><i></i><span>Hail &amp; wind damage</span><i></i><span>Siding</span><i></i><span>Painting</span><i></i><span>Drywall</span><i></i><span>Home repairs</span><i></i>
-          <span>Roof replacement</span><i></i><span>Leak repair</span><i></i><span>Hail &amp; wind damage</span><i></i><span>Siding</span><i></i><span>Painting</span><i></i><span>Drywall</span><i></i><span>Home repairs</span><i></i>
+      <div class="hero__right">
+        <div class="hero__grid" aria-hidden="true">
+          <span class="gl gl--v" style="--x:0%"></span>
+          <span class="gl gl--v" style="--x:62%"></span>
+          <span class="gl gl--v" style="--x:94%"></span>
+          <span class="gl gl--h" style="--y:0%"></span>
+          <span class="gl gl--h" style="--y:11%"></span>
+          <span class="gl gl--h" style="--y:22%"></span>
+          <span class="gl gl--h" style="--y:83%"></span>
+          <span class="gl gl--h" style="--y:100%"></span>
+        </div>
+        <div class="hero__labels">
+          <span>Roofing &amp; Siding</span>
+          <span>Est. 2012</span>
+          <span class="hero__labels-r">Fayetteville, AR</span>
+        </div>
+        <svg class="hero__mark" viewBox="0 0 320 290" aria-hidden="true">
+          <path class="chev chev--1" d="M22 120 160 22l138 98"/>
+          <path class="chev chev--2" d="M22 195 160 97l138 98"/>
+          <path class="chev chev--3" d="M22 270 160 172l138 98"/>
+        </svg>
+      </div>
+      <dl class="spec">
+        <div><dt>Certified</dt><dd>Owens Corning Preferred Contractor</dd></div>
+        <div><dt>Accredited</dt><dd>BBB Accredited since 2013</dd></div>
+        <div><dt>Office</dt><dd>1783 N Buckley Dr, Fayetteville</dd></div>
+        <div><dt>Call</dt><dd><a href="tel:+14792258085">(479) 225-8085</a></dd></div>
+      </dl>
+    </section>
+
+    <!-- EXPLODED ROOF DRAWING -->
+    <section class="layers bg-black" id="layers" data-theme="dark">
+      <div class="layers__sticky">
+        <div class="layers__left">
+          <h2 class="layers__title" data-split>A roof is more than shingles</h2>
+          <div class="layers__text">
+            <p>Under the shingles there are four or five more layers, and each one has a job. When a roof leaks, it's usually because one of them was skipped or put on wrong.</p>
+            <p>On a full replacement we take the roof down to the wood, replace any boards that are soft, and build it back up one layer at a time.</p>
+            <ol class="layers__steps" id="layer-steps">
+              <li data-i="0"><span>01</span>Roof deck</li>
+              <li data-i="1"><span>02</span>Ice &amp; water barrier</li>
+              <li data-i="2"><span>03</span>Underlayment</li>
+              <li data-i="3"><span>04</span>Drip edge</li>
+              <li data-i="4"><span>05</span>Shingles</li>
+              <li data-i="5"><span>06</span>Ridge vent</li>
+            </ol>
+          </div>
+        </div>
+        <div class="layers__right">
+          <svg class="drawing" id="drawing" viewBox="0 0 640 620" role="img" aria-label="Drawing of a roof pulled apart into its layers: roof deck, ice and water barrier, underlayment, drip edge, shingles and ridge vent"></svg>
+          <div class="titleblock" aria-hidden="true">
+            <div class="titleblock__mark"><svg viewBox="0 0 40 34"><path d="M3 15 20 3l17 12M3 24 20 12l17 12M3 33 20 21l17 12" fill="none" stroke="currentColor" stroke-width="5"/></svg></div>
+            <div class="titleblock__rows">
+              <span>Roof assembly, exploded view</span>
+              <span>Drawing no.: PP-01 / <b id="tb-step">00</b></span>
+              <span>Scale: not to scale</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- SERVICES -->
-    <section class="section services" id="services">
-      <div class="wrap">
-        <header class="section__head reveal">
-          <p class="eyebrow eyebrow--dark">What we do</p>
-          <h2>Roofs first.<br>And the rest of the outside of your house.</h2>
-        </header>
-
-        <div class="svc-list">
-          <article class="svc reveal">
-            <span class="svc__num">01</span>
-            <div class="svc__body">
-              <h3>New roofs</h3>
-              <p>When patching stops making sense, we tear off the old roof down to the deck, replace any rotten boards, and put on a new one. We install Owens Corning shingles, and we're a Preferred Contractor with them.</p>
-            </div>
-            <svg class="svc__icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 34 32 10l28 24" /><path d="M12 30v26h40V30"/><path d="M20 40h24M20 47h24"/></svg>
-          </article>
-
-          <article class="svc reveal">
-            <span class="svc__num">02</span>
-            <div class="svc__body">
-              <h3>Roof repair</h3>
-              <p>Water stain on the ceiling? Shingles in the yard after a storm? We find where the water is getting in and fix that spot. If a repair will do the job, we'll tell you so.</p>
-            </div>
-            <svg class="svc__icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 30 32 8l28 22"/><path d="M32 30c-5 8-7 12-7 15a7 7 0 0 0 14 0c0-3-2-7-7-15z"/></svg>
-          </article>
-
-          <article class="svc reveal">
-            <span class="svc__num">03</span>
-            <div class="svc__body">
-              <h3>Siding</h3>
-              <p>New siding, or new boards where the old ones are cracked, loose or soft. It keeps the weather out of your walls and makes the whole house look newer.</p>
-            </div>
-            <svg class="svc__icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48"/><path d="M8 18h48M8 28h48M8 38h48M8 48h48"/></svg>
-          </article>
-
-          <article class="svc reveal">
-            <span class="svc__num">04</span>
-            <div class="svc__body">
-              <h3>Painting</h3>
-              <p>Exterior and interior paint. Trim, fascia, soffits, rooms. We often paint after a roof or siding job so it all looks finished.</p>
-            </div>
-            <svg class="svc__icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="8" width="36" height="14" rx="2"/><path d="M46 15h8v14H30v8"/><rect x="26" y="37" width="8" height="19" rx="2"/></svg>
-          </article>
-
-          <article class="svc reveal">
-            <span class="svc__num">05</span>
-            <div class="svc__body">
-              <h3>Drywall &amp; repairs</h3>
-              <p>Ceiling damaged by an old leak? We fix the roof, then patch and finish the drywall inside, so you don't need to hire anyone else. We take on most other repairs around the house too.</p>
-            </div>
-            <svg class="svc__icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="8" width="48" height="48"/><path d="M26 26h12v12H26z"/><path d="m44 52 10-10"/></svg>
-          </article>
+    <section class="services bg-grey" id="services" data-theme="light">
+      <div class="services__head">
+        <div class="services__head-l">
+          <span class="tag tag--sq">Services</span>
+          <h2 data-split>Everything on the outside of your house</h2>
         </div>
+        <p class="services__head-r">We started with roofs and still do mostly roofs. We also handle siding, paint and drywall, so one crew can finish the job.</p>
+      </div>
+
+      <article class="svc">
+        <div class="svc__n">01 /</div>
+        <div class="svc__art"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M20 110 100 45l80 65"/><path d="M38 96v74h124V96"/><path d="M38 125h124M38 145h124M86 170v-34h28v34"/><path class="acc" d="M20 110 100 45l80 65"/></svg></div>
+        <div class="svc__body">
+          <span class="tag">New roofs</span>
+          <h3>Full replacement, down to the wood</h3>
+          <p>When patching stops making sense, we tear off the old roof, fix any rotten decking, and put on a new one. We install Owens Corning shingles, and we're a Preferred Contractor with them.</p>
+          <a class="button" href="#contact"><span class="button__text"><span class="button__label" data-text="Get a price">Get a price</span></span><span class="button__icon"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc__n">02 /</div>
+        <div class="svc__art"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M20 100 100 40l80 60"/><path d="M40 85v85h120V85"/><path class="acc" d="M100 92c-14 22-20 32-20 40a20 20 0 0 0 40 0c0-8-6-18-20-40z"/></svg></div>
+        <div class="svc__body">
+          <span class="tag">Roof repair</span>
+          <h3>Find the leak, fix the leak</h3>
+          <p>Water stain on the ceiling or shingles in the yard after a storm? We find where the water is getting in and fix that spot. If a repair will do the job, we'll tell you so.</p>
+          <a class="button" href="#contact"><span class="button__text"><span class="button__label" data-text="Book a repair">Book a repair</span></span><span class="button__icon"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc__n">03 /</div>
+        <div class="svc__art"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="30" y="30" width="140" height="140"/><path d="M30 58h140M30 86h140M30 114h140M30 142h140"/><path class="acc" d="M30 86h140v28H30z"/></svg></div>
+        <div class="svc__body">
+          <span class="tag">Siding</span>
+          <h3>New siding, or just the bad boards</h3>
+          <p>Siding keeps the weather out of your walls. We replace boards that are cracked, loose or soft, or put new siding on the whole house.</p>
+          <a class="button" href="#contact"><span class="button__text"><span class="button__label" data-text="Ask about siding">Ask about siding</span></span><span class="button__icon"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc__n">04 /</div>
+        <div class="svc__art"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="40" y="36" width="100" height="36"/><path d="M140 54h24v40H96v24"/><rect class="acc" x="86" y="118" width="20" height="50"/></svg></div>
+        <div class="svc__body">
+          <span class="tag">Painting</span>
+          <h3>Trim, fascia, siding and rooms</h3>
+          <p>Exterior and interior paint. We often paint right after a roof or siding job so the whole house looks finished.</p>
+          <a class="button" href="#contact"><span class="button__text"><span class="button__label" data-text="Ask about paint">Ask about paint</span></span><span class="button__icon"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc__n">05 /</div>
+        <div class="svc__art"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="30" y="30" width="140" height="140"/><rect class="acc" x="78" y="78" width="44" height="44"/><path d="m130 160 30-30"/></svg></div>
+        <div class="svc__body">
+          <span class="tag">Drywall &amp; repairs</span>
+          <h3>Fix the ceiling the leak ruined</h3>
+          <p>After we fix the roof, we patch and finish the drywall inside so you don't need to hire anyone else. We take on most other repairs around the house too.</p>
+          <a class="button" href="#contact"><span class="button__text"><span class="button__label" data-text="Tell us what broke">Tell us what broke</span></span><span class="button__icon"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+        </div>
+      </article>
+    </section>
+
+    <!-- STORM: crosshair + accordion -->
+    <section class="storm bg-grey" id="storm" data-theme="light">
+      <div class="storm__left">
+        <span class="tag tag--sq">After a storm</span>
+        <h2 class="storm__title"><span class="type" id="type-target" data-text="Hail last night? Get it checked before the next rain.">Hail last night? Get it checked before the next rain.</span></h2>
+        <div class="crosshair" id="crosshair" aria-hidden="true">
+          <span class="ch__v"></span><span class="ch__h"></span>
+          <span class="ch__dot"></span>
+          <span class="ch__x">X: 0</span><span class="ch__y">Y: 0</span>
+          <span class="gl gl--v" style="--x:3%"></span>
+          <span class="gl gl--h" style="--y:4%"></span>
+        </div>
+      </div>
+      <div class="storm__right">
+        <p class="storm__lede">Hail damage is hard to see from the ground. A roof can look fine from the driveway and still have bruised shingles that start leaking months later. We'll get up there, take pictures, and show you what we find.</p>
+        <div class="acc-list">
+          <details class="acc-item" open>
+            <summary><span>Hail</span><i></i></summary>
+            <div class="acc-item__body"><p>Look for dents on gutters, roof vents and the top of your AC unit. If metal got dented, your shingles took hits too. Also check the downspouts for piles of the sandy grit that coats shingles.</p></div>
+          </details>
+          <details class="acc-item">
+            <summary><span>Wind</span><i></i></summary>
+            <div class="acc-item__body"><p>Shingles or pieces of shingle in the yard, or bare patches you can see from the street. Wind can also lift shingles and break the seal without tearing them off, and that's harder to spot.</p></div>
+          </details>
+          <details class="acc-item">
+            <summary><span>Leaks</span><i></i></summary>
+            <div class="acc-item__body"><p>A brown ring on a ceiling or a damp spot in the attic. Call soon: the longer water gets in, the more wood and drywall it ruins.</p></div>
+          </details>
+          <details class="acc-item">
+            <summary><span>Age</span><i></i></summary>
+            <div class="acc-item__body"><p>Most asphalt roofs last 15 to 25 years. If yours is in that range and the shingles are curling, cracking or losing grit, it's worth having someone look before it starts leaking.</p></div>
+          </details>
+        </div>
+        <a class="button button--dark" href="tel:+14792258085"><span class="button__text"><span class="button__label" data-text="Have us take a look">Have us take a look</span></span><span class="button__icon"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></a>
+        <p class="storm__note">If there's damage, you'll have photos to show your insurance company. If there isn't, we'll tell you that too.</p>
       </div>
     </section>
 
-    <!-- WORK (shown when photos are added in photos.js) -->
-    <section class="section work" id="work" hidden>
-      <div class="wrap">
-        <header class="section__head section__head--light reveal">
-          <p class="eyebrow">Our work</p>
-          <h2>Houses we’ve worked on.</h2>
-          <p class="section__sub">Real jobs from around Fayetteville and Northwest Arkansas.</p>
-        </header>
-        <div class="ba-list" id="ba-list"></div>
-        <div class="gallery" id="gallery"></div>
-      </div>
-    </section>
-
-    <!-- STORM -->
-    <section class="section storm" id="storm">
-      <div class="wrap storm__grid">
-        <div class="storm__copy reveal">
-          <p class="eyebrow eyebrow--dark">After a storm</p>
-          <h2>Hail last night?<br>Get it looked at before the next rain.</h2>
-          <p>Hail damage is hard to see from the ground. A roof can look fine from the driveway and still have bruised shingles that start leaking months later. We'll get up there, take pictures, and show you what we find.</p>
-          <p>If there's damage, you'll have photos to show your insurance company. If there isn't, we'll tell you that too.</p>
-          <a class="btn btn--dark btn--lg" href="tel:+14792258085">Have us take a look</a>
+    <!-- WORK (shown when photos are listed in photos.js) -->
+    <section class="work bg-black" id="work" data-theme="dark" hidden>
+      <div class="work__head">
+        <span class="tag tag--sq">Our work</span>
+        <h2 data-split>Houses we've worked on</h2>
+        <div class="work__nav">
+          <button class="work__arrow" id="work-prev" aria-label="Previous photo"><svg viewBox="0 0 16 16"><path d="M14 8H3M7 4 3 8l4 4"/></svg></button>
+          <span class="work__count" id="work-count">01 / 01</span>
+          <button class="work__arrow" id="work-next" aria-label="Next photo"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></button>
         </div>
-        <ol class="checklist reveal" aria-label="Signs your roof needs attention">
-          <li><span>Shingles or pieces of shingle in the yard</span></li>
-          <li><span>Dents on gutters, vents or the AC unit</span></li>
-          <li><span>Granules (the sandy grit) collecting at the downspouts</span></li>
-          <li><span>A brown stain on a ceiling or upstairs wall</span></li>
-          <li><span>Curling, cracked or missing shingles</span></li>
-          <li><span>Your roof is 15–20+ years old</span></li>
-        </ol>
       </div>
+      <div class="work__track" id="work-track"></div>
     </section>
 
     <!-- PROCESS -->
-    <section class="section process">
-      <div class="wrap">
-        <header class="section__head reveal">
-          <p class="eyebrow eyebrow--dark">How it goes</p>
-          <h2>Four steps. No runaround.</h2>
-        </header>
-        <ol class="steps">
-          <li class="step reveal"><span class="step__n">1</span><h3>You call</h3><p>Tell us what's going on. A leak, storm damage, or a house that just looks tired.</p></li>
-          <li class="step reveal"><span class="step__n">2</span><h3>We come look</h3><p>We go up on the roof and around the house, and take photos so you can see what we see.</p></li>
-          <li class="step reveal"><span class="step__n">3</span><h3>You get a price</h3><p>You'll know what the job is and what it costs before any work starts.</p></li>
-          <li class="step reveal"><span class="step__n">4</span><h3>We do the work</h3><p>We show up, do the job, and pick up the nails and scraps before we leave.</p></li>
-        </ol>
+    <section class="process bg-grey" data-theme="light">
+      <div class="process__head">
+        <span class="tag tag--sq">How it goes</span>
+        <h2 data-split>Four steps from the first call to a finished roof</h2>
       </div>
+      <ol class="process__grid">
+        <li><span class="tag">Step 01</span><h3>You call</h3><p>Tell us what's going on: a leak, storm damage, or a house that just looks tired.</p></li>
+        <li><span class="tag">Step 02</span><h3>We come look</h3><p>We go up on the roof and around the house, and take photos so you can see what we see.</p></li>
+        <li><span class="tag">Step 03</span><h3>You get a price</h3><p>You'll know what the job is and what it costs before any work starts.</p></li>
+        <li><span class="tag">Step 04</span><h3>We do the work</h3><p>We show up, do the job, and pick up the nails and scraps before we leave.</p></li>
+      </ol>
     </section>
 
     <!-- ABOUT -->
-    <section class="section about" id="about">
-      <div class="wrap about__grid">
-        <div class="about__stamp reveal" aria-hidden="true">
-          <div class="stamp">
-            <svg viewBox="0 0 200 200">
-              <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
-              <text><textPath href="#circ" startOffset="0">PUNCH PRO ROOFING &amp; SIDING · FAYETTEVILLE, AR · </textPath></text>
-            </svg>
-            <div class="stamp__center"><span>Est.</span><b>2012</b></div>
-          </div>
+    <section class="about bg-grey" id="about" data-theme="light">
+      <div class="about__left">
+        <div class="about__year" aria-hidden="true">
+          <span class="gl gl--v" style="--x:3%"></span>
+          <span class="gl gl--h" style="--y:6%"></span>
+          <span class="gl gl--h" style="--y:94%"></span>
+          <span class="about__year-label">Founded</span>
+          <b data-count="2012">2012</b>
         </div>
-        <div class="about__copy reveal">
-          <p class="eyebrow">About us</p>
-          <h2>A Fayetteville company, run by the person who answers the phone.</h2>
-          <p>Punch Pro Roofing &amp; Siding started in Fayetteville in 2012. Owner Philip Vanhook runs it out of an office on North Buckley Drive. We're a small company, and we like it that way. You'll talk to the same people from the first phone call to the last nail.</p>
-          <dl class="facts">
-            <div><dt>Started</dt><dd>2012</dd></div>
-            <div><dt>BBB Accredited</dt><dd>Since 2013</dd></div>
-            <div><dt>Owens Corning</dt><dd>Preferred Contractor</dd></div>
-          </dl>
-        </div>
+      </div>
+      <div class="about__right">
+        <span class="tag tag--sq">About</span>
+        <h2 data-split>A small Fayetteville company, and we like it that way</h2>
+        <p>Punch Pro Roofing &amp; Siding started in Fayetteville in 2012. Owner Philip Vanhook runs it out of an office on North Buckley Drive. You'll talk to the same people from the first phone call to the last nail.</p>
+        <table class="facts">
+          <tr><th>Company</th><td>Punch Pro Roofing &amp; Siding, Inc.</td></tr>
+          <tr><th>Owner</th><td>Philip Vanhook</td></tr>
+          <tr><th>Started</th><td>2012</td></tr>
+          <tr><th>BBB</th><td>Accredited since September 2013</td></tr>
+          <tr><th>Shingles</th><td>Owens Corning Preferred Contractor</td></tr>
+        </table>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <div class="wrap contact__grid">
-        <div class="contact__copy reveal">
-          <p class="eyebrow eyebrow--dark">Get in touch</p>
-          <h2>Call us. A real person picks up.</h2>
-          <a class="contact__phone" href="tel:+14792258085">(479) 225-8085</a>
-          <p class="contact__note">Monday to Friday, 9 to 5. Call after hours and leave a message, and we'll call you back.</p>
-
-          <div class="contact__cards">
-            <a class="card" href="https://www.google.com/maps/search/?api=1&query=1783+N+Buckley+Dr+Fayetteville+AR+72701" target="_blank" rel="noopener">
-              <span class="card__label">Office</span>
-              <span class="card__value">1783 N Buckley Dr<br>Fayetteville, AR 72701</span>
-              <span class="card__go">Directions &rarr;</span>
-            </a>
-            <a class="card" href="sms:+14792258085">
-              <span class="card__label">Text us</span>
-              <span class="card__value">Send a photo of the problem</span>
-              <span class="card__go">Open messages &rarr;</span>
-            </a>
+    <section class="contact bg-black" id="contact" data-theme="dark">
+      <div class="contact__left">
+        <svg class="contact__art" viewBox="0 0 600 600" aria-hidden="true">
+          <path d="M-40 380 300 100l340 280"/>
+          <path d="M-40 470 300 190l340 280"/>
+          <path d="M-40 560 300 280l340 280"/>
+        </svg>
+        <p class="contact__lede">Tell us what's going on with your roof or siding. We'll come out, take a look, and give you a price before any work starts.</p>
+        <dl class="contact__info">
+          <div><dt>Phone</dt><dd><a href="tel:+14792258085">(479) 225-8085</a></dd></div>
+          <div><dt>Office</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=1783+N+Buckley+Dr+Fayetteville+AR+72701" target="_blank" rel="noopener">1783 N Buckley Dr<br>Fayetteville, AR 72701</a></dd></div>
+          <div><dt>Hours</dt><dd>Mon–Fri, 9 to 5</dd></div>
+        </dl>
+      </div>
+      <div class="contact__right">
+        <h2 class="contact__title" data-split>Let's look at your roof</h2>
+        <form class="quote" id="quote" novalidate>
+          <div class="quote__row">
+            <label><span>Name</span><input name="name" autocomplete="name" required></label>
+            <label><span>Phone</span><input name="phone" type="tel" autocomplete="tel" required></label>
           </div>
-        </div>
-
-        <form class="quote reveal" id="quote" novalidate>
-          <h3>Ask for an estimate</h3>
-          <p class="quote__hint">Fill this out and it opens a text message to us with your details already in it.</p>
-          <label>Your name<input name="name" autocomplete="name" required></label>
-          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
-          <label>Street address<input name="address" autocomplete="street-address"></label>
+          <label><span>Street address</span><input name="address" autocomplete="street-address"></label>
           <fieldset>
             <legend>What do you need?</legend>
             <div class="chips">
@@ -284,32 +336,53 @@
               <label><input type="checkbox" name="need" value="Drywall / repair"><span>Drywall / repair</span></label>
             </div>
           </fieldset>
-          <label>Anything else?<textarea name="notes" rows="3"></textarea></label>
-          <button class="btn btn--copper btn--lg btn--block" type="submit">Send it</button>
+          <label><span>Anything else?</span><textarea name="notes" rows="2"></textarea></label>
+          <button class="button button--light" type="submit"><span class="button__text"><span class="button__label" data-text="Send it">Send it</span></span><span class="button__icon"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></button>
+          <p class="quote__hint">On a phone, this opens a text message to us with your details filled in.</p>
           <p class="quote__out" id="quote-out" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="wrap footer__inner">
-      <div class="footer__brand">
-        <b>Punch Pro Roofing &amp; Siding, Inc.</b>
-        <span>1783 N Buckley Dr, Fayetteville, AR 72701</span>
-        <a href="tel:+14792258085">(479) 225-8085</a>
+  <!-- FOOTER -->
+  <footer class="footer bg-coral" data-theme="light">
+    <div class="footer__cols">
+      <div>
+        <span class="tag tag--sq">PP. 01</span>
+        <ul>
+          <li><a href="#layers">How we build a roof</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#storm">Storm damage</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
       </div>
-      <p class="footer__small">&copy; <span id="yr">2026</span> Punch Pro Roofing &amp; Siding, Inc. Owens Corning is a registered trademark of Owens Corning.</p>
+      <div>
+        <span class="tag tag--sq">PP. 02</span>
+        <ul>
+          <li>1783 N Buckley Dr</li>
+          <li>Fayetteville, AR 72701</li>
+          <li>Mon–Fri, 9 to 5</li>
+        </ul>
+      </div>
+      <div>
+        <span class="tag tag--sq">PP. 03</span>
+        <ul>
+          <li><a href="tel:+14792258085">(479) 225-8085</a></li>
+          <li><a href="sms:+14792258085">Text us a photo</a></li>
+          <li><a href="#contact">Ask for an estimate</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true">Punch Pro<i class="sq"></i></div>
+    <div class="footer__bar">
+      <span>&copy; <span id="yr">2026</span> Punch Pro Roofing &amp; Siding, Inc.</span>
+      <span>Fayetteville, Arkansas</span>
+      <span>Owens Corning is a registered trademark of Owens Corning</span>
     </div>
   </footer>
 
   <a class="callbar" href="tel:+14792258085">Call (479) 225-8085</a>
-
-  <dialog class="lightbox" id="lightbox">
-    <button class="lightbox__close" aria-label="Close">&times;</button>
-    <img alt="">
-    <p class="lightbox__cap"></p>
-  </dialog>
 
   <script src="photos.js"></script>
   <script src="script.js"></script>
